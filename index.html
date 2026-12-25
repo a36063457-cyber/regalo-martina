@@ -3,162 +3,138 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Un regalo para Martina | Álvaro</title>
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Una sorpresa especial 💜</title>
 <style>
 *{box-sizing:border-box}
 body{
- margin:0;
- min-height:100vh;
- font-family:Georgia,serif;
- color:#17121c;
- text-align:center;
- overflow-x:hidden;
- background:linear-gradient(145deg,#e9d8ff,#f9e4ef,#fff0cf);
+ margin:0;min-height:100vh;text-align:center;
+ font-family:Georgia,serif;color:#17121c;
+ background:linear-gradient(140deg,#e8d5ff,#ffe3ee,#fff0cf);
 }
-main{padding:35px 15px 70px}
-h1{font-size:clamp(35px,8vw,60px);margin:15px 0;color:#17121c}
-.intro{font-size:18px}
-.stars{position:fixed;inset:0;pointer-events:none;overflow:hidden}
-.star{position:absolute;color:white;animation:twinkle 2s infinite alternate}
-@keyframes twinkle{from{opacity:.2}to{opacity:1}}
-.gift-area{height:310px;display:flex;align-items:center;justify-content:center}
-.gift{position:relative;width:230px;height:210px;cursor:pointer}
+main{padding:35px 15px 60px}
+h1{font-size:clamp(35px,8vw,55px)}
+.gift-area{height:300px;display:grid;place-items:center}
+.gift{width:230px;height:210px;position:relative;cursor:pointer}
 .box{
- position:absolute;bottom:0;left:15px;width:200px;height:150px;
- background:linear-gradient(135deg,#a879db,#8052b5);
- border:3px solid #68408f;border-radius:8px;
- box-shadow:0 12px 25px #59356a55;
+ position:absolute;bottom:0;left:15px;width:200px;height:145px;
+ background:#a879db;border:3px solid #68408f;border-radius:8px;
 }
-.box:before{content:"";position:absolute;left:83px;top:0;width:32px;height:100%;background:#f4c85e}
+.box:after{
+ content:"";position:absolute;left:83px;top:0;width:32px;height:100%;
+ background:#f4c85e
+}
 .lid{
- position:absolute;top:30px;left:5px;width:220px;height:48px;
+ position:absolute;top:32px;left:5px;width:220px;height:45px;
  background:#bd91e8;border:3px solid #68408f;border-radius:8px;
- transform-origin:left bottom;transition:transform 1s;z-index:3;
+ transform-origin:left bottom;transition:transform 1s;z-index:3
 }
-.bow{position:absolute;top:0;left:90px;font-size:45px;z-index:4}
+.bow{position:absolute;top:0;left:90px;font-size:43px;z-index:4}
 .message{
- position:absolute;bottom:35px;left:0;right:0;
- font-size:23px;font-weight:bold;color:#17121c;
- opacity:0;transform:translateY(35px);
+ position:absolute;bottom:30px;left:0;right:0;
+ font-size:22px;font-weight:bold;opacity:0;
 }
 .gift.open .lid{transform:translateY(-85px) rotate(-23deg)}
-.gift.open .message{animation:rise 1.2s .5s forwards}
+.gift.open .message{animation:rise 1s .5s forwards}
 @keyframes rise{
  0%{opacity:0;transform:translateY(35px)}
  70%{opacity:1;transform:translateY(-25px)}
- 85%{transform:translateY(-12px)}
- 100%{opacity:1;transform:translateY(-18px)}
+ 100%{opacity:1;transform:translateY(-15px)}
 }
 button{
- border:0;border-radius:30px;padding:15px 23px;
- margin:15px;background:#8052b5;color:white;
- font-size:16px;font-weight:bold;cursor:pointer;
- box-shadow:0 5px 15px #68408f44;
+ background:#8052b5;color:white;border:0;border-radius:30px;
+ padding:15px 23px;margin:15px;font-size:16px;cursor:pointer
 }
-button:hover{background:#68408f}
 .letter,.secret{
  display:none;max-width:650px;margin:25px auto;padding:25px;
- background:#ffffffd9;border-radius:20px;
- box-shadow:0 8px 25px #68408f22;
- line-height:1.8;font-size:18px;
+ background:#ffffffdf;border-radius:20px;line-height:1.8;
+ box-shadow:0 8px 25px #68408f22;font-size:18px
 }
 .letter h2,.secret h2{color:#68408f}
 .secret{border:2px dashed #bd91e8}
-.footer{margin-top:35px;font-size:15px}
-.confetti{position:fixed;top:-30px;pointer-events:none;animation:fall 3s linear forwards}
+.star{position:fixed;color:white;pointer-events:none;animation:twinkle 2s infinite alternate}
+@keyframes twinkle{to{opacity:.2}}
+.confetti{position:fixed;top:-30px;animation:fall 3s linear forwards;pointer-events:none}
 @keyframes fall{to{transform:translateY(110vh) rotate(600deg);opacity:0}}
 </style>
 </head>
-
 <body>
-<div class="stars" id="stars"></div>
-
 <main>
- <p class="intro">✨ He preparado algo especial para ti ✨</p>
- <h1>MARTINA 💜</h1>
- <p>Hay regalos que se abren con las manos y otros con una sonrisa...</p>
+<p>✨ Un pequeño detalle preparado con mucho cariño ✨</p>
+<h1>🎁 UNA SORPRESA PARA TI 🎁</h1>
+<p>Hay cosas que no necesitan un motivo para regalarse.</p>
 
- <div class="gift-area">
-  <div class="gift" id="gift" onclick="openGift()">
-   <div class="message">¡SORPRESA, MARTINA! 💜</div>
-   <div class="box"></div>
-   <div class="lid"></div>
-   <div class="bow">🎀</div>
-  </div>
+<div class="gift-area">
+ <div class="gift" id="gift" onclick="openGift()">
+  <div class="message">¡SORPRESA! 💜</div>
+  <div class="box"></div>
+  <div class="lid"></div>
+  <div class="bow">🎀</div>
  </div>
+</div>
 
- <p id="instruction">Pulsa directamente sobre la caja para abrirla.</p>
+<p id="instruction">Pulsa sobre la caja para abrirla.</p>
 
- <section class="letter" id="letter">
-  <h2>Una carta para Martina 💌</h2>
-  <p>¡Feliz día de Reyes!</p>
-  <p>Quería prepararte algo diferente, un pequeño detalle para recordarte lo importante que es tener una amistad como la nuestra.</p>
-  <p>Después de tantos años, tenemos un montón de recuerdos, risas y momentos que siempre guardaré con cariño.</p>
-  <p>Gracias por estar ahí, por ser como eres y por todos esos momentos que hacen que una amistad sea especial.</p>
-  <p>Espero que sigamos sumando recuerdos, aventuras y muchas más risas durante muchísimo tiempo.</p>
-  <p>¡Nunca cambies, Martina!</p>
-  <p><strong>Con cariño, Álvaro 💜</strong></p>
+<section class="letter" id="letter">
+<h2>💌 Una carta especial</h2>
+<p>Quería preparar algo diferente, un pequeño detalle para recordarte lo bonito que es tener una amistad de verdad.</p>
+<p>Hay recuerdos que siempre nos sacan una sonrisa, momentos que se quedan guardados y personas que hacen que los días sean mejores.</p>
+<p>Gracias por las risas, las aventuras, las conversaciones y todos esos momentos que hacen especial una amistad.</p>
+<p>Ojalá sigamos creando muchísimos recuerdos y compartiendo nuevas aventuras.</p>
+<p>¡Nunca pierdas esa forma tan especial de ser!</p>
+<p><strong>Con mucho cariño. 💜</strong></p>
+<button onclick="showSecret()">DESCUBRIR LA ÚLTIMA SORPRESA ⭐</button>
+</section>
 
-  <button onclick="showSecret()">DESCUBRIR LA ÚLTIMA SORPRESA ⭐</button>
- </section>
-
- <section class="secret" id="secret">
-  <h2>🌟 Una última cosita...</h2>
-  <p>Los mejores regalos no siempre vienen envueltos en papel. A veces son las personas que aparecen en nuestra vida y se quedan en nuestros recuerdos.</p>
-  <p>Gracias por tantos momentos de amistad, Martina.</p>
-  <h2>¡ESTA SORPRESA ES SOLO PARA TI! 🦋</h2>
-  <p><strong>De Álvaro, con mucho cariño.</strong></p>
- </section>
-
- <p class="footer">Una amistad, mil recuerdos y muchas sonrisas. ✨</p>
+<section class="secret" id="secret">
+<h2>🌟 UN MENSAJE SECRETO 🌟</h2>
+<p>Los mejores regalos no siempre vienen envueltos en papel. A veces son los recuerdos, las risas y las personas que hacen especial nuestra vida.</p>
+<p>Esta pequeña sorpresa es un recordatorio de que la amistad es algo que merece cuidarse.</p>
+<h2>¡GRACIAS POR TANTOS MOMENTOS! 🦋</h2>
+<p>💜✨🌸</p>
+</section>
+<p>Una amistad, mil recuerdos y muchas sonrisas. ✨</p>
 </main>
 
 <script>
-const stars=document.getElementById("stars");
-for(let i=0;i<95;i++){
- const s=document.createElement("span");
- s.className="star";
- s.textContent="✦";
+for(let i=0;i<80;i++){
+ let s=document.createElement("span");
+ s.className="star";s.textContent="✦";
  s.style.left=Math.random()*100+"%";
  s.style.top=Math.random()*100+"%";
  s.style.fontSize=(8+Math.random()*15)+"px";
- s.style.animationDelay=Math.random()*2+"s";
- stars.appendChild(s);
+ document.body.appendChild(s);
 }
-
 let opened=false;
 function confetti(){
- const symbols=["✨","💜","🌸","⭐","🦋","💝"];
+ let symbols=["✨","💜","🌸","⭐","🦋"];
  for(let i=0;i<35;i++){
-  const el=document.createElement("span");
+  let el=document.createElement("span");
   el.className="confetti";
   el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
   el.style.left=Math.random()*100+"%";
-  el.style.animationDelay=Math.random()*1.5+"s";
-  el.style.fontSize=(15+Math.random()*18)+"px";
+  el.style.animationDelay=Math.random()+"s";
   document.body.appendChild(el);
-  setTimeout(()=>el.remove(),4500);
+  setTimeout(()=>el.remove(),4000);
  }
 }
-
 function openGift(){
  if(opened)return;
  opened=true;
  document.getElementById("gift").classList.add("open");
- document.getElementById("instruction").textContent="¡Espero que te guste! 💜";
+ document.getElementById("instruction").textContent="¡Que disfrutes de esta sorpresa! 💜";
  confetti();
  setTimeout(()=>{
-  document.getElementById("letter").style.display="block";
-  document.getElementById("letter").scrollIntoView({behavior:"smooth"});
- },1900);
+  let letter=document.getElementById("letter");
+  letter.style.display="block";
+  letter.scrollIntoView({behavior:"smooth"});
+ },1800);
 }
-
 function showSecret(){
- document.getElementById("secret").style.display="block";
+ let secret=document.getElementById("secret");
+ secret.style.display="block";
  confetti();
- document.getElementById("secret").scrollIntoView({behavior:"smooth"});
+ secret.scrollIntoView({behavior:"smooth"});
 }
 </script>
 </body>
