@@ -1,24 +1,27 @@
-﻿
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Una sorpresa especial 💜</title>
+<title>Para Helena 💜</title>
 <style>
 *{box-sizing:border-box}
 body{
  margin:0;min-height:100vh;text-align:center;
- font-family:Georgia,serif;color:#17121c;
- background:linear-gradient(140deg,#e8d5ff,#ffe3ee,#fff0cf);
+ font-family:Georgia,serif;color:#21152c;
+ background:linear-gradient(145deg,#171b49,#51428c,#d5a9df);
+ overflow-x:hidden;
 }
-main{padding:35px 15px 60px}
-h1{font-size:clamp(35px,8vw,55px)}
+main{padding:30px 15px 65px}
+h1{font-size:clamp(38px,9vw,65px);color:white}
+p{line-height:1.8}
+.intro{color:#fff;font-size:18px}
 .gift-area{height:300px;display:grid;place-items:center}
 .gift{width:230px;height:210px;position:relative;cursor:pointer}
 .box{
  position:absolute;bottom:0;left:15px;width:200px;height:145px;
- background:#a879db;border:3px solid #68408f;border-radius:8px;
+ background:#a879db;border:3px solid #e8c5ff;border-radius:8px;
 }
 .box:after{
  content:"";position:absolute;left:83px;top:0;width:32px;height:100%;
@@ -26,13 +29,13 @@ h1{font-size:clamp(35px,8vw,55px)}
 }
 .lid{
  position:absolute;top:32px;left:5px;width:220px;height:45px;
- background:#bd91e8;border:3px solid #68408f;border-radius:8px;
+ background:#c59ae9;border:3px solid #e8c5ff;border-radius:8px;
  transform-origin:left bottom;transition:transform 1s;z-index:3
 }
 .bow{position:absolute;top:0;left:90px;font-size:43px;z-index:4}
 .message{
  position:absolute;bottom:30px;left:0;right:0;
- font-size:22px;font-weight:bold;opacity:0;
+ font-size:22px;font-weight:bold;opacity:0;color:white
 }
 .gift.open .lid{transform:translateY(-85px) rotate(-23deg)}
 .gift.open .message{animation:rise 1s .5s forwards}
@@ -42,73 +45,88 @@ h1{font-size:clamp(35px,8vw,55px)}
  100%{opacity:1;transform:translateY(-15px)}
 }
 button{
- background:#8052b5;color:white;border:0;border-radius:30px;
- padding:15px 23px;margin:15px;font-size:16px;cursor:pointer
+ background:#e4b7f4;color:#29143d;border:0;border-radius:30px;
+ padding:15px 23px;margin:15px;font-size:16px;font-weight:bold;cursor:pointer
 }
 .letter,.secret{
- display:none;max-width:650px;margin:25px auto;padding:25px;
- background:#ffffffdf;border-radius:20px;line-height:1.8;
- box-shadow:0 8px 25px #68408f22;font-size:18px
+ display:none;max-width:680px;margin:25px auto;padding:25px;
+ background:#fff0ff;border-radius:22px;line-height:1.8;
+ box-shadow:0 8px 25px #0005;font-size:18px
 }
-.letter h2,.secret h2{color:#68408f}
-.secret{border:2px dashed #bd91e8}
+.letter h2,.secret h2{color:#71418e}
+.secret{border:2px dashed #b77cda}
 .star{position:fixed;color:white;pointer-events:none;animation:twinkle 2s infinite alternate}
 @keyframes twinkle{to{opacity:.2}}
 .confetti{position:fixed;top:-30px;animation:fall 3s linear forwards;pointer-events:none}
 @keyframes fall{to{transform:translateY(110vh) rotate(600deg);opacity:0}}
+.footer{color:white;margin-top:35px}
 </style>
 </head>
 <body>
 <main>
-<p>✨ Un pequeño detalle preparado con mucho cariño ✨</p>
-<h1>🎁 UNA SORPRESA PARA TI 🎁</h1>
-<p>Hay cosas que no necesitan un motivo para regalarse.</p>
+<p class="intro">🌙 Aunque haya kilómetros de por medio...</p>
+<h1>PARA HELENA 💜</h1>
+<p class="intro">Hay amistades que ni la distancia puede separar.</p>
 
 <div class="gift-area">
  <div class="gift" id="gift" onclick="openGift()">
-  <div class="message">¡SORPRESA! 💜</div>
+  <div class="message">¡UNA SORPRESA PARA TI! 💜</div>
   <div class="box"></div>
   <div class="lid"></div>
   <div class="bow">🎀</div>
  </div>
 </div>
 
-<p id="instruction">Pulsa sobre la caja para abrirla.</p>
+<p class="intro" id="instruction">Toca la caja para descubrir tu regalo.</p>
 
 <section class="letter" id="letter">
-<h2>💌 Una carta especial</h2>
-<p>Quería preparar algo diferente, un pequeño detalle para recordarte lo bonito que es tener una amistad de verdad.</p>
-<p>Hay recuerdos que siempre nos sacan una sonrisa, momentos que se quedan guardados y personas que hacen que los días sean mejores.</p>
-<p>Gracias por las risas, las aventuras, las conversaciones y todos esos momentos que hacen especial una amistad.</p>
-<p>Ojalá sigamos creando muchísimos recuerdos y compartiendo nuevas aventuras.</p>
-<p>¡Nunca pierdas esa forma tan especial de ser!</p>
-<p><strong>Con mucho cariño. 💜</strong></p>
-<button onclick="showSecret()">DESCUBRIR LA ÚLTIMA SORPRESA ⭐</button>
+<h2>💌 Una carta para mi mejor amiga</h2>
+
+<p>Helena, quería prepararte algo especial para recordarte lo importante que eres para mí.</p>
+
+<p>Aunque estemos lejos y no podamos vernos siempre que queramos, eso no cambia nuestra amistad.</p>
+
+<p>Porque una amistad de verdad no depende de estar en el mismo sitio, sino de estar ahí, aunque sea a través de una pantalla, un mensaje o una llamada.</p>
+
+<p>Gracias por todas las risas, las conversaciones, los momentos compartidos y por ser una persona tan especial.</p>
+
+<p>Ojalá llegue el día en que podamos compartir muchísimos más momentos en persona y crear recuerdos que todavía nos quedan por vivir.</p>
+
+<p><strong>La distancia nos separa, pero nuestra amistad nos mantiene cerca. 💜</strong></p>
+
+<p>¡Nunca cambies!</p>
+
+<button onclick="showSecret()">ABRIR EL MENSAJE SECRETO ⭐</button>
 </section>
 
 <section class="secret" id="secret">
-<h2>🌟 UN MENSAJE SECRETO 🌟</h2>
-<p>Los mejores regalos no siempre vienen envueltos en papel. A veces son los recuerdos, las risas y las personas que hacen especial nuestra vida.</p>
-<p>Esta pequeña sorpresa es un recordatorio de que la amistad es algo que merece cuidarse.</p>
-<h2>¡GRACIAS POR TANTOS MOMENTOS! 🦋</h2>
-<p>💜✨🌸</p>
+<h2>🌟 UN SECRETO PARA TI 🌟</h2>
+
+<p>Si algún día la distancia parece demasiado grande, recuerda que hay amistades que siguen siendo especiales aunque haya kilómetros entre ellas.</p>
+
+<p>Y tú eres una de esas personas que merece la pena tener en la vida.</p>
+
+<h2>¡GRACIAS POR SER MI MEJOR AMIGA! 🦋</h2>
+<p>💜🌙✨</p>
 </section>
-<p>Una amistad, mil recuerdos y muchas sonrisas. ✨</p>
+
+<p class="footer">Dos lugares diferentes, una amistad enorme. 💜</p>
 </main>
 
 <script>
-for(let i=0;i<80;i++){
+for(let i=0;i<100;i++){
  let s=document.createElement("span");
  s.className="star";s.textContent="✦";
  s.style.left=Math.random()*100+"%";
  s.style.top=Math.random()*100+"%";
  s.style.fontSize=(8+Math.random()*15)+"px";
+ s.style.animationDelay=Math.random()*2+"s";
  document.body.appendChild(s);
 }
 let opened=false;
 function confetti(){
- let symbols=["✨","💜","🌸","⭐","🦋"];
- for(let i=0;i<35;i++){
+ let symbols=["✨","💜","🌸","⭐","🦋","💫"];
+ for(let i=0;i<40;i++){
   let el=document.createElement("span");
   el.className="confetti";
   el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
@@ -122,7 +140,7 @@ function openGift(){
  if(opened)return;
  opened=true;
  document.getElementById("gift").classList.add("open");
- document.getElementById("instruction").textContent="¡Que disfrutes de esta sorpresa! 💜";
+ document.getElementById("instruction").textContent="¡Espero que te guste, Helena! 💜";
  confetti();
  setTimeout(()=>{
   let letter=document.getElementById("letter");
